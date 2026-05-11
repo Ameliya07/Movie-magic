@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safi-Amelia | Online Cinema ✨</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <video autoplay muted loop id="bg-video">
+        <source src="background.mp4" type="video/mp4">
+    </video>
+
+    <nav class="navbar">
+        <div class="logo">SAFI-AMELIA</div>
+        <ul class="nav-links">
+            <li><a href="#" onclick="location.reload()">Главная</a></li>
+            <li><a href="#" id="fav-link">Избранное ❤️</a></li>
+            <li>
+                <button id="music-btn" class="music-ctrl">🎵 Музыка: Выкл</button>
+                <audio id="bg-music" loop src="music.mp3"></audio>
+            </li>
+        </ul>
+        <form id="form">
+            <input type="text" id="search" class="search-input" placeholder="Найти фильм...">
+        </form>
+    </nav>
+
+    <header>
+        <h1 id="title" class="neon-title">Movie World</h1>
+        <p>Наслаждайся просмотром в своем розовом мире 🌸</p>
+    </header>
+
+    <main id="main" class="container"></main>
+
+    <div class="pagination">
+        <button id="prev" class="nav-btn">←</button>
+        <div id="page-buttons"></div>
+        <button id="next" class="nav-btn">→</button>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="video-player-container"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
